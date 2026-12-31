@@ -1,0 +1,22 @@
+{
+  "name": "gitverse-city",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000",
+    "test": "node --test tests/*.test.js && python -m unittest discover -s tests"
+  },
+  "dependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "6.0.2",
+    "lucide-react": "0.563.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  }
+}
